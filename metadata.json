@@ -1,0 +1,8 @@
+{
+  "name": "Mi Dinero",
+  "description": "Aplicación móvil moderna y sencilla para el control de finanzas personales: saldo disponible, ingresos y gastos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
